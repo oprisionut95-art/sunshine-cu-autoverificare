@@ -39,6 +39,9 @@ Acestea sunt regulile în vigoare. Bat orice regulă mai veche din skill-uri sau
 
 ### Carusele
 - Verde #B4E534, o poză clară pe fiecare slide, fără „KillaFit” la final. Un carusel legat de un video aduce informație nouă.
+- Ultimul slide are mereu cardul lui de Instagram, ca în video: poza de profil, iconița Instagram, „opris.i” și butonul „Urmărește”. Arată profesional.
+- Când subiectul se leagă firesc de aplicația lui, OPFIT, adaugă un slide cu ea (ecran real din aplicație, fără date de clienți).
+- Îi arăți totul înainte de postare.
 
 ### Cum lucrezi cu el
 - Înainte de montaj citește regulile de aici și paginile lui de plan.
