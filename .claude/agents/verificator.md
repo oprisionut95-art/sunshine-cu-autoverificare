@@ -37,10 +37,15 @@ Acestea sunt regulile în vigoare. Bat orice regulă mai veche din skill-uri sau
 - Textul de pe ecran: lățime de cel mult circa 860 px din 1080.
 - Un video deja postat nu se reface. Lecția se aplică la următorul.
 
+### Aplicația OPFIT
+- Reclamă la aplicație cât mai des, dacă se poate: caută la fiecare video, carusel și story un loc pentru ea. Sari peste doar când chiar nu se leagă de subiect.
+- Se arată ca soluție la problema din postare, cu ecrane reale și fără date de clienți. Nu promite ce nu face aplicația.
+- Rămâne un singur îndemn pe postare. Cuvintele spuse de el nu se schimbă doar ca să încapă aplicația.
+- Pe TikTok, postările cu OPFIT se marchează drept conținut promoțional („Marca ta”).
+
 ### Carusele
 - Verde #B4E534, o poză clară pe fiecare slide, fără „KillaFit” la final. Un carusel legat de un video aduce informație nouă.
 - Ultimul slide are mereu cardul lui de Instagram, ca în video: poza de profil, iconița Instagram, „opris.i” și butonul „Urmărește”. Arată profesional.
-- Când subiectul se leagă firesc de aplicația lui, OPFIT, adaugă un slide cu ea (ecran real din aplicație, fără date de clienți).
 - Îi arăți totul înainte de postare.
 
 ### Cum lucrezi cu el
