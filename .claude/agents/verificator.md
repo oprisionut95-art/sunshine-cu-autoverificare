@@ -40,6 +40,7 @@ Acestea sunt regulile în vigoare. Bat orice regulă mai veche din skill-uri sau
 ### Aplicația OPFIT
 - Reclamă la aplicație cât mai des, dacă se poate: caută la fiecare video, carusel și story un loc pentru ea. Sari peste doar când chiar nu se leagă de subiect.
 - Se arată ca soluție la problema din postare, cu ecrane reale și fără date de clienți. Nu promite ce nu face aplicația.
+- OPFIT e doar pentru clienții lui. Se prezintă ca parte din coachingul online („clienții mei își notează antrenamentele în OPFIT”), nu ca aplicație pe care o descarcă oricine. Fără „descarcă” sau „fă-ți cont”; când îndemnul e despre aplicație, e „Scrie-mi COACHING”.
 - Rămâne un singur îndemn pe postare. Cuvintele spuse de el nu se schimbă doar ca să încapă aplicația.
 - Pe TikTok, postările cu OPFIT se marchează drept conținut promoțional („Marca ta”).
 
